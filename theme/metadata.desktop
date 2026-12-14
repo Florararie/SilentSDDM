@@ -1,0 +1,17 @@
+; Flory login theme - SilentSDDM (https://github.com/uiriansan/SilentSDDM)
+; restyled for the Flory Quickshell / Hyprland dots.
+
+[SddmGreeterTheme]
+Name=Flory
+Type=sddm-theme
+Description=Silent theme painted in the Flory palette.
+License=GPL-3.0-or-later
+Version=1.5.0
+Theme-Id=flory
+Theme-API=2.0
+MainScript=Main.qml
+Screenshot=docs/previews/flory.png
+TranslationsDirectory=translations
+QtVersion=6
+
+ConfigFile=configs/flory.conf

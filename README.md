@@ -6,7 +6,7 @@ See [README](https://github.com/Florararie/SilentSDDM/blob/main/README.md) on [m
 
 Further SDDM changes for my own liking.
 
-`/etc/sddm.conf.d/10-wayland.conf` - changer SDDM compositor to Hyprland
+`/etc/sddm.conf.d/10-wayland.conf` - Change SDDM compositor to Hyprland
 
 ```conf
 [General]
